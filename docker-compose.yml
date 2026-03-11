@@ -1,0 +1,9 @@
+services:
+  beautybot:
+    build: .
+    container_name: beautybot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
